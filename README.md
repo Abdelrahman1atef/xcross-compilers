@@ -22,7 +22,7 @@ Flutter publishes its iOS AOT compiler (`gen_snapshot`) **for macOS only**, so r
 
 ## What you get
 
-Each Flutter stable release that passes verification gets a release here, named after its version (`3.47.8`). New Flutter versions are added within hours; older ones back to Flutter 3.0 are being filled in, newest first.
+Each Flutter stable release that passes verification gets a release here, named after its version (`3.47.8`). Every Flutter 3.x release (3.0 and newer) has one; a new Flutter version is added within hours.
 
 | Host | Release | Profile |
 |---|:---:|:---:|
@@ -30,6 +30,8 @@ Each Flutter stable release that passes verification gets a release here, named 
 | `windows-arm64` | ✅ | ✅ |
 | `linux-x64` | ✅ | ✅ |
 | `linux-arm64` | ✅ | ✅ |
+
+Flutter **3.35 and newer** has all four hosts. Flutter **3.0 to 3.34** has the two Linux hosts only: the Dart sources of those releases do not build on Windows yet.
 
 Each release holds `gen_snapshot-<release|profile>-<host>.zip` (the compiler at the root, plus `licenses/`) and a `manifest.json` with the Flutter version, the engine and Dart revisions, and the SHA-256 of every zip and executable.
 
